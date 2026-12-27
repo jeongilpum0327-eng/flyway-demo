@@ -1,0 +1,12 @@
+name: Flyway versions
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  flyway:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: jeongilpum0327-eng/branchproof@main
